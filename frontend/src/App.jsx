@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { Routes, Route } from "react-router-dom";
 
+import { API_BASE_URL } from "./config/api";
 import Navbar from "./components/Navbar";
 
 import Home from "./pages/Home";
@@ -9,10 +10,6 @@ import Products from "./pages/Products";
 import ProductDetail from "./pages/ProductDetail";
 import CartPage from "./pages/CartPage";
 import Contact from "./pages/Contact";
-
-const API_BASE_URL = (
-  import.meta.env.VITE_API_URL || "http://localhost:8000/api"
-).replace(/\/$/, "");
 
 function App() {
   const [products, setProducts] = useState([]);
